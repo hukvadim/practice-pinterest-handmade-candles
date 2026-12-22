@@ -1,0 +1,27 @@
+{
+  "fictional": true,
+  "brand": "Лампа",
+  "products": [
+    {
+      "id": "C01",
+      "name": "Свічка в склі 200 мл",
+      "price_uah": 280,
+      "url": "https://example.com/lampa/glass-200"
+    },
+    {
+      "id": "C02",
+      "name": "Набір із трьох свічок",
+      "price_uah": 750,
+      "url": "https://example.com/lampa/set-three"
+    },
+    {
+      "id": "C03",
+      "name": "Свічка в бетоні",
+      "price_uah": 340,
+      "url": "https://example.com/lampa/concrete"
+    }
+  ],
+  "burn_time": null,
+  "wax_composition": null,
+  "availability": null
+}
